@@ -2733,3 +2733,11 @@ a {
 
 html:not([data-theme="DARK"]) body{background:var(--background)}
 html:not([data-theme="DARK"]) *{box-shadow:none!important;background-image:none!important} :focus-visible{outline:2px solid var(--secondary);outline-offset:3px}
+
+html[data-theme="DARK"] {
+ body { background:var(--bg-primary);color:var(--text-primary); }
+ input, select, textarea { accent-color:var(--primary); }
+ :focus-visible { outline:2px solid var(--focus-ring);outline-offset:3px; }
+ button:not(:disabled):active { filter:brightness(.9); }
+ .warning, .warn, .status-warning { color:var(--warning); }
+}

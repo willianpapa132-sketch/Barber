@@ -8,6 +8,14 @@ import org.springframework.web.bind.annotation.GetMapping;
 
 @Controller
 public class HomeController {
+    private final bruninho.Barbeiro.repository.ConfiguracaoBarbeariaRepository configuracoes;
+    public HomeController(bruninho.Barbeiro.repository.ConfiguracaoBarbeariaRepository configuracoes){this.configuracoes=configuracoes;}
+    @org.springframework.web.bind.annotation.ModelAttribute("temaSistema")
+    public String temaSistema(){
+        if(bruninho.Barbeiro.platform.TenantContext.isPlatform()) return "LIGHT";
+        return configuracoes.atual().map(c -> c.getTemaSistema().name()).orElse("LIGHT");
+    }
+
 
     @GetMapping("/")
     public String home(Authentication authentication) {
