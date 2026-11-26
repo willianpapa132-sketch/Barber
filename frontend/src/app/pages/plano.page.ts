@@ -40,7 +40,7 @@ interface PlanoPageResponse {
 @Component({
   selector: 'app-plano-page',
   imports: [RouterLink, BottomNav, FormsModule],
-  styles: [`.preference-card{margin:20px 0;padding:20px;border:1px solid var(--color-133);border-radius:14px;background:var(--color-682);color:var(--color-285)}.preference-card label{display:block;margin-bottom:10px}.preference-card select{width:100%;padding:12px;border-radius:8px;background:var(--color-685);color:var(--color-285);border:1px solid var(--color-133);font:inherit}.preference-card p{font-size:14px;line-height:1.5}.preference-card button{margin-top:14px}.plan-feedback{padding:12px;color:var(--color-695)}.plan-feedback.success{color:var(--color-696)}`],
+  styles: [`.preference-card{margin:0;padding:16px;border:1px solid var(--border);border-radius:8px;background:var(--bg-secondary);color:var(--text-primary)}.preference-card label{display:block;margin-bottom:10px}.preference-card select{width:100%;padding:12px;border-radius:8px;background:var(--input-bg);color:var(--text-primary);border:1px solid var(--input-border);font:inherit}.preference-card p{font-size:14px;line-height:1.5}.preference-card button{margin-top:14px}.plan-feedback{padding:12px;color:var(--color-695)}.plan-feedback.success{color:var(--color-696)}`],
   template: `
     <main class="client-shell plan-page-shell">
       <header class="plan-topbar">
@@ -62,15 +62,15 @@ interface PlanoPageResponse {
         @if(successMessage){<p class="plan-feedback success" role="status">{{successMessage}}</p>}
         @if (planoAtual && !showAvailablePlans) {
           <section class="current-plan-view">
-            <h2>Seu plano atual</h2>
+            <h2>Sua assinatura</h2>
             <article class="current-plan-card">
               <div class="current-plan-head">
-                <span class="plan-crown" aria-hidden="true">&#9819;</span>
+                <span class="plan-crown" aria-hidden="true">&#10022;</span>
                 <div>
                   <strong>{{ planoAtual.nome }}</strong>
-                  <small class="current-badge"><span aria-hidden="true">&#9819;</span> Seu plano atual</small>
+                  <small class="current-badge"><span aria-hidden="true">&#10022;</span> Seu plano atual</small>
                 </div>
-                <p><b>{{ formatPrice(planoAtual.valorMensal) }}</b><small>/mes</small></p>
+                <p><b>{{ formatPrice(planoAtual.valorMensal) }}</b><small>/m?s</small></p>
               </div>
 
               <div class="plan-card-divider"></div>
@@ -83,7 +83,7 @@ interface PlanoPageResponse {
                 </ul>
                 <div class="advance-info">
                   <span aria-hidden="true">&#128197;</span>
-                  <p>Agende com ate<br />{{ planoAtual.diasMaximoAntecedencia }} dias de antecedencia</p>
+                  <p>Agende com at? {{ planoAtual.diasMaximoAntecedencia }} dias de anteced?ncia</p>
                 </div>
               </div>
             </article>
@@ -110,8 +110,8 @@ interface PlanoPageResponse {
             <button class="upgrade-card" type="button" (click)="showAvailablePlans = true">
               <span aria-hidden="true">&#8599;</span>
               <span>
-                <strong>Quer mais beneficios?</strong>
-                <small>Veja outros planos e faca um upgrade do seu plano atual.</small>
+                <strong>Conhecer outros planos</strong>
+                <small>Compare as op??es dispon?veis para sua rotina.</small>
               </span>
               <i aria-hidden="true">&rsaquo;</i>
             </button>
@@ -130,7 +130,7 @@ interface PlanoPageResponse {
           <section class="plans-list-view">
             @if (!planoAtual) {
               <section class="plans-intro-card">
-                <span class="plan-crown" aria-hidden="true">&#9819;</span>
+                <span class="plan-crown" aria-hidden="true">&#10022;</span>
                 <div>
                   <strong>Planos mensais</strong>
                   <p>Mais praticidade, economia e vantagens para o seu estilo.</p>
@@ -148,7 +148,7 @@ interface PlanoPageResponse {
                   <article class="available-plan-card">
                     <div class="available-plan-head">
                       <strong>{{ plano.nome }}</strong>
-                      <p><b>{{ formatPrice(plano.valorMensal) }}</b><small>/mes</small></p>
+                      <p><b>{{ formatPrice(plano.valorMensal) }}</b><small>/m?s</small></p>
                     </div>
                     @if (plano.descricao) {
                       <p class="plan-description">{{ plano.descricao }}</p>
@@ -161,7 +161,7 @@ interface PlanoPageResponse {
                       </ul>
                       <div class="advance-info">
                         <span aria-hidden="true">&#128197;</span>
-                        <p>Agende com ate<br />{{ plano.diasMaximoAntecedencia }} dias de antecedencia</p>
+                        <p>Agende com at? {{ plano.diasMaximoAntecedencia }} dias de anteced?ncia</p>
                       </div>
                     </div>
                     @if(selectedPlanId===plano.id){

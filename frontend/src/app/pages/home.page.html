@@ -3,8 +3,8 @@
     <header class="home-topbar">
       <div class="home-client">
         <div>
-          <span>Ola,</span>
-          <strong>{{ clientName }}</strong>
+          <p class="client-eyebrow">SEU ESPA?O ? BARBEARIA</p><span>Ol?,</span>
+          <strong>{{ clientName }}</strong><p class="client-welcome">Seu pr?ximo cuidado come?a aqui.</p>
         </div>
       </div>
     </header>
@@ -19,7 +19,7 @@
       </section>
     } @else {
       <a class="home-plan-card" routerLink="/plano">
-        <span class="home-plan-icon" aria-hidden="true">&#9819;</span>
+        <span class="home-plan-icon" aria-hidden="true">&#10022;</span>
         <span>
           <strong>Plano Mensal</strong>
           <small>Mais vantagens para o seu estilo.</small>
@@ -29,7 +29,7 @@
 
       @if (nextAppointment; as appointment) {
         <a class="home-next-card has-appointment" [routerLink]="['/agendamentos', appointment.id]">
-          <h2><span aria-hidden="true">&#128197;</span> Proximo agendamento</h2>
+          <h2><span aria-hidden="true">&#128197;</span> Pr?ximo agendamento</h2>
           <div class="home-next-body">
             <img [alt]="'Foto de ' + appointment.barberName" [src]="avatarUrl(appointment.barberAvatarUrl)" />
             <div>
@@ -45,7 +45,7 @@
         <section class="home-next-card empty">
           <span aria-hidden="true">&#128197;</span>
           <strong>Nenhum agendamento marcado</strong>
-          <small>Que tal agendar seu proximo corte?</small>
+          <small>Que tal agendar seu pr?ximo corte?</small>
         </section>
       }
 
