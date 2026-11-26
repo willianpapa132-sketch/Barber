@@ -3,7 +3,7 @@
   @if(error()){<p class="error" role="alert">{{error()}} @if(!dados){<button (click)="load()">Tentar novamente</button>}</p>}
   @if(success()){<p class="success" role="status">{{success()}}</p>}
   @if(!loading()&&dados;as d){
-    <form #form="ngForm" (ngSubmit)="form.valid&&salvar()">
+    <section class="panel"><h2>Apar?ncia do sistema</h2><label><input type="radio" name="tema" value="LIGHT" [(ngModel)]="temaSistema">Tema claro ? Padr?o</label><label><input type="radio" name="tema" value="DARK" [(ngModel)]="temaSistema">Tema escuro ? Cl?ssico</label><button type="button" (click)="salvarTema()">Salvar apar?ncia</button></section><form #form="ngForm" (ngSubmit)="form.valid&&salvar()">
       <header class="hero"><div><h1>Configurações da Barbearia</h1><p>Personalize as informações e os horários de funcionamento</p></div><button class="gold" type="submit" [disabled]="saving()||form.invalid">{{saving()?'Salvando...':'Salvar alterações'}}</button></header>
       <fieldset class="settings-grid" [disabled]="saving()">
         <section class="panel company"><header><span class="icon">▤</span><div><h2>Dados da Barbearia</h2><p>Informações principais da sua barbearia</p></div></header>

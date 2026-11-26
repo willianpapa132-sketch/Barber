@@ -19,13 +19,21 @@ public class HorariosService {
     private final AgendamentoRepository agendamentos;
     private final ComissaoBarbeiroRepository comissoes;
     private final ComissaoPlanoRepository pontos;
+
+
     public HorariosService(HorarioFuncionamentoRepository horarios, ConfiguracaoBarbeariaRepository configuracoes,
             BarbeiroRepository barbeiros, JornadaBarbeiroRepository jornadas, AgendamentoRepository agendamentos,
             ComissaoBarbeiroRepository comissoes, ComissaoPlanoRepository pontos) {
         this.horarios=horarios; this.configuracoes=configuracoes; this.barbeiros=barbeiros; this.jornadas=jornadas;
         this.agendamentos=agendamentos; this.comissoes=comissoes; this.pontos=pontos;
     }
+
     @Transactional(readOnly=true)
+    public void salvarTema(bruninho.Barbeiro.domain.TemaSistema tema) {
+        var config = configuracoes.bloquear().orElseThrow();
+        config.setTemaSistema(tema);
+        configuracoes.save(config);
+    }
     public ConfiguracaoResponse consultar() { return resposta(configuracoes.atual().orElseThrow(),0,0); }
 
     @Transactional

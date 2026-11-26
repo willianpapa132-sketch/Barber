@@ -23,6 +23,9 @@ public class ConfiguracaoBarbearia extends bruninho.Barbeiro.platform.EmpresaSco
     private Long id;
     @Column(nullable = false)
     private String nome = "Barbearia Bruninho";
+    @jakarta.persistence.Enumerated(jakarta.persistence.EnumType.STRING)
+    @Column(nullable = false)
+    private TemaSistema temaSistema = TemaSistema.LIGHT;
     private String telefone;
     private String endereco;
     @PositiveOrZero

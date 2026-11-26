@@ -40,7 +40,7 @@ interface PlanoPageResponse {
 @Component({
   selector: 'app-plano-page',
   imports: [RouterLink, BottomNav, FormsModule],
-  styles: [`.preference-card{margin:20px 0;padding:20px;border:1px solid #354650;border-radius:14px;background:#12212a;color:#edf2f5}.preference-card label{display:block;margin-bottom:10px}.preference-card select{width:100%;padding:12px;border-radius:8px;background:#0b1923;color:#edf2f5;border:1px solid #354650;font:inherit}.preference-card p{font-size:14px;line-height:1.5}.preference-card button{margin-top:14px}.plan-feedback{padding:12px;color:#ff9ca5}.plan-feedback.success{color:#64dca4}`],
+  styles: [`.preference-card{margin:20px 0;padding:20px;border:1px solid var(--color-133);border-radius:14px;background:var(--color-682);color:var(--color-285)}.preference-card label{display:block;margin-bottom:10px}.preference-card select{width:100%;padding:12px;border-radius:8px;background:var(--color-685);color:var(--color-285);border:1px solid var(--color-133);font:inherit}.preference-card p{font-size:14px;line-height:1.5}.preference-card button{margin-top:14px}.plan-feedback{padding:12px;color:var(--color-695)}.plan-feedback.success{color:var(--color-696)}`],
   template: `
     <main class="client-shell plan-page-shell">
       <header class="plan-topbar">

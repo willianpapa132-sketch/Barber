@@ -1,14 +1,15 @@
+@use './theme';
 @use './app/barbeiro/barbeiro';
 :root {
-  --client-bg: #fbfaf7;
-  --client-card: #fffefa;
-  --client-ink: #101014;
-  --client-muted: #8a8a92;
-  --client-soft: #f5f1ea;
-  --client-line: #ece8df;
-  --client-gold: #bd9149;
-  --client-yellow: #ffe45c;
-  --client-green: #66865c;
+  --client-bg: var(--color-0);
+  --client-card: var(--color-1);
+  --client-ink: var(--color-2);
+  --client-muted: var(--color-3);
+  --client-soft: var(--color-4);
+  --client-line: var(--color-5);
+  --client-gold: var(--color-6);
+  --client-yellow: var(--color-7);
+  --client-green: var(--color-8);
 }
 
 * {
@@ -23,7 +24,7 @@ body {
 body {
   margin: 0;
   background:
-    radial-gradient(circle at top, rgba(199, 184, 157, 0.18), transparent 34rem),
+    radial-gradient(circle at top, var(--color-9), transparent 34rem),
     var(--client-bg);
   color: var(--client-ink);
   font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
@@ -40,7 +41,7 @@ a {
   margin: 0 auto;
   padding: 32px 22px 112px;
   background:
-    linear-gradient(180deg, rgba(255, 255, 255, 0.92), rgba(251, 250, 247, 0.98)),
+    linear-gradient(180deg, var(--color-10), var(--color-11)),
     var(--client-bg);
 }
 
@@ -59,7 +60,7 @@ a {
 
 .client-brand {
   margin: 0 0 8px;
-  color: #b79572;
+  color: var(--color-12);
   font-size: 12px;
   font-weight: 600;
   letter-spacing: 8px;
@@ -99,7 +100,7 @@ a {
   overflow: hidden;
   color: white;
   background:
-    linear-gradient(90deg, rgba(0, 0, 0, 0.86), rgba(0, 0, 0, 0.44) 48%, rgba(0, 0, 0, 0.72)),
+    linear-gradient(90deg, var(--color-13), var(--color-14) 48%, var(--color-15)),
     url("https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=900&q=80") center/cover;
 }
 
@@ -116,7 +117,7 @@ a {
   width: 28px;
   height: 2px;
   margin-top: 18px;
-  background: #e2bd72;
+  background: var(--color-16);
 }
 
 .banner-mark {
@@ -139,7 +140,7 @@ a {
 }
 
 .banner-mark small {
-  color: #ddd0be;
+  color: var(--color-17);
   font-family: Georgia, "Times New Roman", serif;
   font-size: 10px;
   letter-spacing: 3px;
@@ -147,10 +148,10 @@ a {
 
 .plan-shortcut,
 .history-card {
-  background: rgba(255, 255, 255, 0.82);
-  border: 1px solid rgba(242, 238, 231, 0.9);
+  background: var(--color-18);
+  border: 1px solid var(--color-19);
   border-radius: 14px;
-  box-shadow: 0 16px 36px rgba(48, 38, 20, 0.07);
+  box-shadow: 0 16px 36px var(--color-20);
 }
 
 .plan-shortcut {
@@ -168,7 +169,7 @@ a {
   display: grid;
   place-items: center;
   border-radius: 12px;
-  background: #f6f0e6;
+  background: var(--color-21);
   color: var(--client-gold);
   font-size: 36px;
   line-height: 1;
@@ -200,7 +201,7 @@ a {
 
 .chevron,
 .next-arrow {
-  color: #8f8f95;
+  color: var(--color-22);
   font-size: 42px;
   font-weight: 200;
   line-height: 1;
@@ -210,7 +211,7 @@ a {
   padding: 14px 14px 18px;
   border: 2px solid var(--client-yellow);
   border-radius: 16px;
-  background: rgba(255, 255, 255, 0.74);
+  background: var(--color-23);
 }
 
 .section-head {
@@ -254,12 +255,12 @@ a {
   height: 29px;
   display: grid;
   place-items: center;
-  color: #09090b;
+  color: var(--color-24);
   font-size: 30px;
 }
 
 .calendar-icon {
-  border: 2px solid #111;
+  border: 2px solid var(--color-25);
   border-radius: 5px;
   position: relative;
 }
@@ -271,14 +272,14 @@ a {
   right: 5px;
   top: 8px;
   height: 2px;
-  background: #111;
+  background: var(--color-25);
 }
 
 .calendar-icon::after {
   content: "";
   width: 5px;
   height: 5px;
-  border: 2px solid #111;
+  border: 2px solid var(--color-25);
   border-bottom: 0;
   border-radius: 3px 3px 0 0;
   position: absolute;
@@ -299,13 +300,13 @@ a {
   place-items: center;
   align-content: center;
   border-radius: 10px;
-  background: linear-gradient(135deg, #faf8f5, #f3f0ea);
-  box-shadow: inset 0 0 0 1px rgba(244, 241, 236, 0.78);
+  background: linear-gradient(135deg, var(--color-26), var(--color-27));
+  box-shadow: inset 0 0 0 1px var(--color-28);
 }
 
 .date-tile span,
 .date-tile small {
-  color: #8a8a92;
+  color: var(--color-3);
   font-size: 14px;
   font-weight: 700;
   letter-spacing: 2px;
@@ -320,7 +321,7 @@ a {
 
 .appointment-divider {
   height: 96px;
-  background: #dedde2;
+  background: var(--color-29);
 }
 
 .appointment-info {
@@ -341,7 +342,7 @@ a {
 .time-row span,
 .service-row span {
   width: 28px;
-  color: #060606;
+  color: var(--color-30);
   font-size: 30px;
   line-height: 1;
   text-align: center;
@@ -461,8 +462,8 @@ a {
   gap: 7px;
   padding: 8px 12px;
   border-radius: 999px;
-  background: #f0f1ed;
-  color: #4f734d;
+  background: var(--color-31);
+  color: var(--color-32);
   font-size: 14px;
   white-space: nowrap;
 }
@@ -488,9 +489,9 @@ a {
   border-radius: 11px;
   color: white;
   background:
-    linear-gradient(135deg, #2b2b2b, #111 58%, #272521),
-    #171717;
-  box-shadow: 0 14px 24px rgba(0, 0, 0, 0.18);
+    linear-gradient(135deg, var(--color-33), var(--color-25) 58%, var(--color-34)),
+    var(--color-35);
+  box-shadow: 0 14px 24px var(--color-36);
 }
 
 .new-appointment span {
@@ -527,10 +528,10 @@ a {
   align-items: start;
   margin: 0 auto;
   padding: 11px 16px 8px;
-  border-top: 1px solid #e8e5df;
-  background: rgba(255, 255, 255, 0.94);
+  border-top: 1px solid var(--color-37);
+  background: var(--color-38);
   backdrop-filter: blur(16px);
-  box-shadow: 0 -16px 28px rgba(31, 30, 27, 0.06);
+  box-shadow: 0 -16px 28px var(--color-39);
 }
 
 .client-bottom-nav a {
@@ -538,7 +539,7 @@ a {
   display: grid;
   justify-items: center;
   gap: 3px;
-  color: #7d7d82;
+  color: var(--color-40);
   font-size: 12px;
   text-align: center;
 }
@@ -601,7 +602,7 @@ a {
   padding: 16px;
   border: 1px solid var(--client-line);
   border-radius: 12px;
-  background: rgba(255, 255, 255, 0.82);
+  background: var(--color-18);
 }
 
 .detail-hero img {
@@ -656,15 +657,15 @@ a {
 }
 
 .plan-page-shell {
-  --plan-yellow: #ffdf38;
-  --plan-yellow-soft: #ffe66a;
-  --plan-card: rgba(19, 21, 22, 0.88);
-  --plan-line: rgba(255, 255, 255, 0.1);
-  --plan-muted: rgba(255, 255, 255, 0.72);
+  --plan-yellow: var(--color-41);
+  --plan-yellow-soft: var(--color-42);
+  --plan-card: var(--color-43);
+  --plan-line: var(--color-44);
+  --plan-muted: var(--color-45);
   color: white;
   background:
-    radial-gradient(circle at 78% 0, rgba(255, 223, 56, 0.18), transparent 18rem),
-    linear-gradient(180deg, #090a0a 0%, #0f1111 48%, #070808 100%);
+    radial-gradient(circle at 78% 0, var(--color-46), transparent 18rem),
+    linear-gradient(180deg, var(--color-47) 0%, var(--color-48) 48%, var(--color-49) 100%);
 }
 
 .plan-topbar {
@@ -717,9 +718,9 @@ a {
   border: 1px solid var(--plan-line);
   border-radius: 14px;
   background:
-    linear-gradient(135deg, rgba(255, 223, 56, 0.08), rgba(255, 223, 56, 0) 42%),
+    linear-gradient(135deg, var(--color-50), var(--color-51) 42%),
     var(--plan-card);
-  box-shadow: 0 18px 36px rgba(0, 0, 0, 0.22);
+  box-shadow: 0 18px 36px var(--color-52);
 }
 
 .plans-intro-card {
@@ -797,7 +798,7 @@ a {
 
 .available-plan-head small,
 .current-plan-head small {
-  color: rgba(255, 255, 255, 0.78);
+  color: var(--color-53);
   font-size: 15px;
 }
 
@@ -827,7 +828,7 @@ a {
   grid-column: 2;
   width: 1px;
   height: 88%;
-  background: rgba(255, 223, 56, 0.18);
+  background: var(--color-46);
 }
 
 .plan-service-list {
@@ -843,7 +844,7 @@ a {
   align-items: center;
   gap: 9px;
   min-width: 0;
-  color: rgba(255, 255, 255, 0.92);
+  color: var(--color-10);
   font-size: 16px;
   line-height: 1.12;
 }
@@ -856,7 +857,7 @@ a {
   place-items: center;
   border-radius: 50%;
   background: var(--plan-yellow-soft);
-  color: #111;
+  color: var(--color-25);
   font-size: 12px;
   font-weight: 900;
 }
@@ -890,8 +891,8 @@ a {
   padding: 0 12px;
   border: 0;
   border-radius: 10px;
-  background: linear-gradient(180deg, #ffe979, #ffd739);
-  color: #060606;
+  background: linear-gradient(180deg, var(--color-54), var(--color-55));
+  color: var(--color-30);
   cursor: pointer;
   font: inherit;
   font-size: 15px;
@@ -934,7 +935,7 @@ a {
   margin-top: 9px;
   padding: 7px 12px;
   border-radius: 999px;
-  background: rgba(255, 223, 56, 0.19);
+  background: var(--color-56);
   color: var(--plan-yellow) !important;
   font-size: 12px !important;
   font-weight: 800;
@@ -946,7 +947,7 @@ a {
 
 .plan-card-divider {
   height: 1px;
-  background: rgba(255, 223, 56, 0.18);
+  background: var(--color-46);
 }
 
 .upgrade-card {
@@ -956,7 +957,7 @@ a {
   align-items: center;
   min-height: 120px;
   padding: 18px;
-  border-color: rgba(255, 255, 255, 0.08);
+  border-color: var(--color-57);
   color: white;
   cursor: pointer;
   font: inherit;
@@ -1012,7 +1013,7 @@ a {
   height: 31px;
   display: grid;
   place-items: center;
-  border: 2px solid rgba(255, 255, 255, 0.8);
+  border: 2px solid var(--color-58);
   border-radius: 6px;
   font-size: 22px;
 }
@@ -1058,7 +1059,7 @@ a {
 }
 
 .plan-state-card.error {
-  color: #ffe1e1;
+  color: var(--color-59);
 }
 
 .plan-state-card button {
@@ -1068,32 +1069,32 @@ a {
   border: 0;
   border-radius: 10px;
   background: var(--plan-yellow);
-  color: #111;
+  color: var(--color-25);
   cursor: pointer;
   font: inherit;
   font-weight: 800;
 }
 
 .profile-page-shell {
-  --profile-yellow: #ffdb35;
-  --profile-card: rgba(21, 23, 24, 0.84);
-  --profile-line: rgba(255, 255, 255, 0.1);
-  --profile-muted: rgba(255, 255, 255, 0.64);
+  --profile-yellow: var(--color-60);
+  --profile-card: var(--color-61);
+  --profile-line: var(--color-44);
+  --profile-muted: var(--color-62);
   color: white;
   background:
-    radial-gradient(circle at 70% -10%, rgba(255, 219, 53, 0.13), transparent 16rem),
-    linear-gradient(180deg, #090a0a 0%, #0b0d0d 52%, #070808 100%);
+    radial-gradient(circle at 70% -10%, var(--color-63), transparent 16rem),
+    linear-gradient(180deg, var(--color-47) 0%, var(--color-64) 52%, var(--color-49) 100%);
 }
 
 .appointments-page-shell {
-  --appointments-yellow: #ffdb35;
-  --appointments-card: rgba(18, 20, 21, 0.86);
-  --appointments-line: rgba(255, 255, 255, 0.1);
-  --appointments-muted: rgba(255, 255, 255, 0.66);
+  --appointments-yellow: var(--color-60);
+  --appointments-card: var(--color-65);
+  --appointments-line: var(--color-44);
+  --appointments-muted: var(--color-66);
   color: white;
   background:
-    radial-gradient(circle at 74% -8%, rgba(255, 219, 53, 0.14), transparent 16rem),
-    linear-gradient(180deg, #090a0a 0%, #0b0d0d 52%, #070808 100%);
+    radial-gradient(circle at 74% -8%, var(--color-67), transparent 16rem),
+    linear-gradient(180deg, var(--color-47) 0%, var(--color-64) 52%, var(--color-49) 100%);
 }
 
 .profile-page-shell ~ app-bottom-nav .client-bottom-nav,
@@ -1101,9 +1102,9 @@ a {
 .appointments-page-shell ~ app-bottom-nav .client-bottom-nav,
 .agendar-page-shell ~ app-bottom-nav .client-bottom-nav,
 .home-page-shell ~ app-bottom-nav .client-bottom-nav {
-  border-top-color: rgba(255, 255, 255, 0.08);
-  background: rgba(18, 20, 20, 0.92);
-  box-shadow: 0 -18px 32px rgba(0, 0, 0, 0.26);
+  border-top-color: var(--color-57);
+  background: var(--color-68);
+  box-shadow: 0 -18px 32px var(--color-69);
 }
 
 .profile-page-shell ~ app-bottom-nav .client-bottom-nav a,
@@ -1111,7 +1112,7 @@ a {
 .appointments-page-shell ~ app-bottom-nav .client-bottom-nav a,
 .agendar-page-shell ~ app-bottom-nav .client-bottom-nav a,
 .home-page-shell ~ app-bottom-nav .client-bottom-nav a {
-  color: rgba(255, 255, 255, 0.62);
+  color: var(--color-70);
 }
 
 .profile-page-shell ~ app-bottom-nav .client-bottom-nav a.active,
@@ -1119,20 +1120,20 @@ a {
 .appointments-page-shell ~ app-bottom-nav .client-bottom-nav a.active,
 .agendar-page-shell ~ app-bottom-nav .client-bottom-nav a.active,
 .home-page-shell ~ app-bottom-nav .client-bottom-nav a.active {
-  color: var(--profile-yellow, #ffdb35);
+  color: var(--profile-yellow, var(--color-60));
 }
 
 .home-page-shell {
-  --home-yellow: #ffdb35;
-  --home-card: rgba(18, 20, 21, 0.88);
-  --home-line: rgba(255, 255, 255, 0.1);
-  --home-muted: rgba(255, 255, 255, 0.68);
+  --home-yellow: var(--color-60);
+  --home-card: var(--color-71);
+  --home-line: var(--color-44);
+  --home-muted: var(--color-72);
   display: grid;
   align-content: start;
   color: white;
   background:
-    radial-gradient(circle at 74% -8%, rgba(255, 219, 53, 0.13), transparent 15rem),
-    linear-gradient(180deg, #080909 0%, #0b0d0d 54%, #070808 100%);
+    radial-gradient(circle at 74% -8%, var(--color-63), transparent 15rem),
+    linear-gradient(180deg, var(--color-73) 0%, var(--color-64) 54%, var(--color-49) 100%);
 }
 
 .home-main {
@@ -1162,7 +1163,7 @@ a {
 }
 
 .home-client span {
-  color: rgba(255, 255, 255, 0.82);
+  color: var(--color-18);
   font-size: 19px;
   line-height: 1.05;
 }
@@ -1182,7 +1183,7 @@ a {
   border: 1px solid var(--home-line);
   border-radius: 18px;
   background:
-    linear-gradient(135deg, rgba(255, 219, 53, 0.05), rgba(255, 219, 53, 0) 48%),
+    linear-gradient(135deg, var(--color-74), var(--color-75) 48%),
     var(--home-card);
 }
 
@@ -1229,7 +1230,7 @@ a {
 }
 
 .home-plan-card i {
-  color: rgba(255, 255, 255, 0.72);
+  color: var(--color-45);
   font-size: 44px;
   font-style: normal;
   font-weight: 300;
@@ -1317,7 +1318,7 @@ a {
 }
 
 .home-next-card.empty > span {
-  color: rgba(255, 255, 255, 0.46);
+  color: var(--color-76);
   font-size: 56px;
   line-height: 1;
 }
@@ -1334,9 +1335,9 @@ a {
   justify-content: center;
   gap: 15px;
   border-radius: 14px;
-  background: linear-gradient(180deg, #ffe878, #ffd43b);
-  color: #080808;
-  box-shadow: 0 18px 32px rgba(255, 219, 53, 0.16);
+  background: linear-gradient(180deg, var(--color-77), var(--color-78));
+  color: var(--color-79);
+  box-shadow: 0 18px 32px var(--color-80);
 }
 
 .home-new-appointment span {
@@ -1357,22 +1358,22 @@ a {
 }
 
 .home-state-card.error {
-  color: #ffdada;
+  color: var(--color-81);
 }
 
 .agendar-page-shell {
-  --booking-yellow: #ffdb35;
-  --booking-card: rgba(18, 20, 21, 0.9);
-  --booking-card-soft: rgba(255, 255, 255, 0.045);
-  --booking-line: rgba(255, 255, 255, 0.11);
-  --booking-muted: rgba(255, 255, 255, 0.68);
+  --booking-yellow: var(--color-60);
+  --booking-card: var(--color-82);
+  --booking-card-soft: var(--color-83);
+  --booking-line: var(--color-84);
+  --booking-muted: var(--color-72);
   display: grid;
   align-content: start;
   gap: 16px;
   color: white;
   background:
-    radial-gradient(circle at 74% -6%, rgba(255, 219, 53, 0.13), transparent 16rem),
-    linear-gradient(180deg, #080909 0%, #0d0f0f 56%, #070808 100%);
+    radial-gradient(circle at 74% -6%, var(--color-63), transparent 16rem),
+    linear-gradient(180deg, var(--color-73) 0%, var(--color-85) 56%, var(--color-49) 100%);
 }
 
 .agendar-topbar {
@@ -1417,10 +1418,10 @@ a {
   display: grid;
   place-items: center;
   justify-self: center;
-  border: 1px solid rgba(255, 255, 255, 0.36);
+  border: 1px solid var(--color-86);
   border-radius: 50%;
-  background: #151718;
-  color: rgba(255, 255, 255, 0.72);
+  background: var(--color-87);
+  color: var(--color-45);
   font-size: 14px;
   font-weight: 900;
 }
@@ -1431,7 +1432,7 @@ a {
   right: 29px;
   width: calc(100% + 28px);
   height: 2px;
-  background: rgba(255, 255, 255, 0.24);
+  background: var(--color-88);
   z-index: -1;
 }
 
@@ -1442,8 +1443,8 @@ a {
 .booking-steps span.active,
 .booking-steps span.done {
   border-color: var(--booking-yellow);
-  background: linear-gradient(180deg, #ffe977, #ffd636);
-  color: #080808;
+  background: linear-gradient(180deg, var(--color-89), var(--color-90));
+  color: var(--color-79);
 }
 
 .booking-steps span.active::before,
@@ -1460,7 +1461,7 @@ a {
   border: 1px solid var(--booking-line);
   border-radius: 12px;
   background:
-    linear-gradient(135deg, rgba(255, 219, 53, 0.06), rgba(255, 219, 53, 0) 46%),
+    linear-gradient(135deg, var(--color-91), var(--color-75) 46%),
     var(--booking-card);
 }
 
@@ -1553,7 +1554,7 @@ a {
 .booking-barber-card.selected,
 .booking-service-card.selected {
   border: 2px solid var(--booking-yellow);
-  box-shadow: 0 16px 34px rgba(255, 219, 53, 0.08);
+  box-shadow: 0 16px 34px var(--color-92);
 }
 
 .booking-barber-card img,
@@ -1594,7 +1595,7 @@ a {
 
 .booking-barber-card em {
   overflow: hidden;
-  color: rgba(255, 255, 255, 0.8);
+  color: var(--color-58);
   font-size: 12px;
   font-style: normal;
   line-height: 1.1;
@@ -1607,7 +1608,7 @@ a {
 }
 
 .booking-barber-card i {
-  color: rgba(255, 255, 255, 0.78);
+  color: var(--color-53);
   font-size: 36px;
   font-style: normal;
   font-weight: 300;
@@ -1659,7 +1660,7 @@ a {
   height: 26px;
   display: grid;
   place-items: center;
-  border: 2px solid rgba(255, 255, 255, 0.34);
+  border: 2px solid var(--color-93);
   border-radius: 7px;
   color: transparent;
   font-style: normal;
@@ -1669,7 +1670,7 @@ a {
 .service-price i.checked {
   border-color: var(--booking-yellow);
   background: var(--booking-yellow);
-  color: #080808;
+  color: var(--color-79);
 }
 
 .booking-summary-card {
@@ -1706,8 +1707,8 @@ a {
 .booking-primary-action {
   width: 100%;
   margin-top: 2px;
-  background: linear-gradient(180deg, #ffe977, #ffd634);
-  color: #080808;
+  background: linear-gradient(180deg, var(--color-89), var(--color-94));
+  color: var(--color-79);
 }
 
 .booking-primary-action:disabled,
@@ -1717,8 +1718,8 @@ a {
 }
 
 .booking-secondary-action {
-  background: rgba(255, 255, 255, 0.08);
-  color: rgba(255, 255, 255, 0.86);
+  background: var(--color-57);
+  color: var(--color-95);
 }
 
 .booking-actions-row {
@@ -1787,7 +1788,7 @@ a {
   border: 0;
   border-radius: 10px;
   background: transparent;
-  color: rgba(255, 255, 255, 0.38);
+  color: var(--color-96);
   font: inherit;
   font-size: 14px;
 }
@@ -1800,7 +1801,7 @@ a {
 
 .calendar-grid button.selected {
   background: var(--booking-yellow);
-  color: #080808;
+  color: var(--color-79);
   font-weight: 900;
 }
 
@@ -1856,7 +1857,7 @@ a {
 .booking-times-grid button.selected {
   border-color: var(--booking-yellow);
   background: var(--booking-yellow);
-  color: #080808;
+  color: var(--color-79);
   font-weight: 900;
 }
 
@@ -1868,7 +1869,7 @@ a {
 }
 
 .booking-state-card.error {
-  color: #ffdada;
+  color: var(--color-81);
 }
 
 .booking-state-card button {
@@ -1878,7 +1879,7 @@ a {
   border: 0;
   border-radius: 9px;
   background: var(--booking-yellow);
-  color: #080808;
+  color: var(--color-79);
   cursor: pointer;
   font: inherit;
   font-weight: 800;
@@ -1907,22 +1908,22 @@ a {
   padding: 1px;
   border: 1px solid var(--appointments-line);
   border-radius: 14px;
-  background: rgba(255, 255, 255, 0.03);
+  background: var(--color-97);
 }
 
 .appointments-tabs button {
   border: 0;
   border-radius: 13px;
   background: transparent;
-  color: rgba(255, 255, 255, 0.86);
+  color: var(--color-95);
   cursor: pointer;
   font: inherit;
   font-size: 18px;
 }
 
 .appointments-tabs button.active {
-  background: linear-gradient(180deg, #ffe977, #ffd828);
-  color: #080808;
+  background: linear-gradient(180deg, var(--color-89), var(--color-98));
+  color: var(--color-79);
   font-weight: 900;
 }
 
@@ -1941,14 +1942,14 @@ a {
   border: 1px solid var(--appointments-line);
   border-radius: 18px;
   background:
-    linear-gradient(135deg, rgba(255, 219, 53, 0.05), rgba(255, 219, 53, 0) 46%),
+    linear-gradient(135deg, var(--color-74), var(--color-75) 46%),
     var(--appointments-card);
-  box-shadow: 0 18px 36px rgba(0, 0, 0, 0.22);
+  box-shadow: 0 18px 36px var(--color-52);
 }
 
 .appointment-list-card.featured {
   border: 2px solid var(--appointments-yellow);
-  box-shadow: 0 18px 44px rgba(255, 219, 53, 0.1);
+  box-shadow: 0 18px 44px var(--color-99);
 }
 
 .appointment-list-card > img {
@@ -1985,9 +1986,9 @@ a {
   gap: 8px;
   min-height: 40px;
   padding: 0 14px;
-  border: 1px solid rgba(255, 219, 53, 0.32);
+  border: 1px solid var(--color-100);
   border-radius: 999px;
-  background: rgba(255, 219, 53, 0.13);
+  background: var(--color-63);
   color: var(--appointments-yellow);
   font-size: 15px;
   font-weight: 800;
@@ -2004,7 +2005,7 @@ a {
   grid-template-columns: 34px minmax(0, 1fr);
   gap: 10px;
   align-items: center;
-  color: rgba(255, 255, 255, 0.9);
+  color: var(--color-101);
 }
 
 .appointment-card-row > i {
@@ -2038,7 +2039,7 @@ a {
 }
 
 .appointment-card-arrow {
-  color: rgba(255, 255, 255, 0.75);
+  color: var(--color-102);
   font-size: 48px;
   font-style: normal;
   font-weight: 300;
@@ -2056,7 +2057,7 @@ a {
 }
 
 .appointments-state-card.error {
-  color: #ffdada;
+  color: var(--color-81);
 }
 
 .appointments-state-card button {
@@ -2066,7 +2067,7 @@ a {
   border: 0;
   border-radius: 9px;
   background: var(--appointments-yellow);
-  color: #080808;
+  color: var(--color-79);
   cursor: pointer;
   font: inherit;
   font-weight: 800;
@@ -2108,9 +2109,9 @@ a {
   inset: 10px 18px 4px;
   border-radius: 13px;
   background:
-    linear-gradient(180deg, rgba(255, 219, 53, 0.2), rgba(255, 219, 53, 0.06)),
-    #222629;
-  box-shadow: 0 16px 28px rgba(0, 0, 0, 0.25);
+    linear-gradient(180deg, var(--color-103), var(--color-91)),
+    var(--color-104);
+  box-shadow: 0 16px 28px var(--color-105);
 }
 
 .empty-calendar::after {
@@ -2120,8 +2121,8 @@ a {
   top: 36px;
   width: 43px;
   height: 7px;
-  border-top: 7px solid rgba(255, 219, 53, 0.42);
-  border-bottom: 7px solid rgba(255, 219, 53, 0.22);
+  border-top: 7px solid var(--color-106);
+  border-bottom: 7px solid var(--color-107);
 }
 
 .empty-calendar span::before,
@@ -2153,7 +2154,7 @@ a {
   height: 52px;
   border: 5px solid var(--appointments-yellow);
   border-radius: 50%;
-  background: #222629;
+  background: var(--color-104);
 }
 
 .empty-calendar i::before,
@@ -2206,7 +2207,7 @@ a {
 }
 
 .appointment-detail-card strong {
-  color: rgba(255, 255, 255, 0.86);
+  color: var(--color-95);
   font-size: 18px;
 }
 
@@ -2289,7 +2290,7 @@ a {
   border: 1px solid var(--profile-line);
   border-radius: 12px;
   background:
-    linear-gradient(135deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.01)),
+    linear-gradient(135deg, var(--color-108), var(--color-109)),
     var(--profile-card);
   color: white;
   cursor: pointer;
@@ -2305,7 +2306,7 @@ a {
 }
 
 .profile-menu i {
-  color: rgba(255, 255, 255, 0.72);
+  color: var(--color-45);
   font-size: 42px;
   font-style: normal;
   font-weight: 300;
@@ -2337,7 +2338,7 @@ a {
 }
 
 .profile-state-card.error {
-  color: #ffdada;
+  color: var(--color-81);
 }
 
 .profile-state-card button {
@@ -2347,7 +2348,7 @@ a {
   border: 0;
   border-radius: 8px;
   background: var(--profile-yellow);
-  color: #080808;
+  color: var(--color-79);
   cursor: pointer;
   font: inherit;
   font-weight: 800;
@@ -2395,7 +2396,7 @@ a {
 }
 
 .edit-profile-form label > span {
-  color: rgba(255, 255, 255, 0.82);
+  color: var(--color-18);
   font-size: 16px;
 }
 
@@ -2404,13 +2405,13 @@ a {
   grid-template-columns: 42px minmax(0, 1fr);
   align-items: center;
   min-height: 58px;
-  border: 1px solid rgba(255, 255, 255, 0.2);
+  border: 1px solid var(--color-110);
   border-radius: 12px;
-  background: rgba(22, 24, 25, 0.76);
+  background: var(--color-111);
 }
 
 .edit-profile-form i {
-  color: rgba(255, 255, 255, 0.58);
+  color: var(--color-112);
   font-size: 24px;
   font-style: normal;
   text-align: center;
@@ -2428,7 +2429,7 @@ a {
 }
 
 .edit-profile-form input::placeholder {
-  color: rgba(255, 255, 255, 0.42);
+  color: var(--color-113);
 }
 
 .save-profile-button {
@@ -2440,8 +2441,8 @@ a {
   margin-top: 110px;
   border: 0;
   border-radius: 14px;
-  background: linear-gradient(180deg, #ffe879, #ffd63a);
-  color: #080808;
+  background: linear-gradient(180deg, var(--color-114), var(--color-115));
+  color: var(--color-79);
   cursor: pointer;
   font: inherit;
   font-size: 19px;
@@ -2715,17 +2716,20 @@ a {
   }
 }
 
-.appointment-status-actions{display:flex;gap:6px;flex-wrap:wrap}.appointment-status-actions button{font-size:11px;padding:4px 6px;border:1px solid #394752;border-radius:4px;background:#202b32;color:#ddd;cursor:pointer}
+.appointment-status-actions{display:flex;gap:6px;flex-wrap:wrap}.appointment-status-actions button{font-size:11px;padding:4px 6px;border:1px solid var(--color-116);border-radius:4px;background:var(--color-117);color:var(--color-118);cursor:pointer}
 @media print{app-admin-comanda .admin-layout>aside,app-admin-comanda .workspace>header{display:none!important}app-admin-comanda .admin-layout{display:block!important}app-admin-comanda .workspace{margin:0!important}app-admin-comanda .workspace>main{padding:0!important}}
 
 @media(max-width:760px){app-admin-comanda .admin-layout .brand{padding-right:105px}app-admin-comanda .admin-layout .brand div{font-size:16px}}
 
-@media print{body:has(app-admin-comanda),app-admin-comanda .admin-layout,app-admin-comanda .workspace{background:#fff!important;color:#111!important}}
-.cancel-plan-card {margin:24px 0;padding:20px;border:1px solid #5e3939;border-radius:14px;background:#211719;color:#f5f3ed}
+@media print{body:has(app-admin-comanda),app-admin-comanda .admin-layout,app-admin-comanda .workspace{background:var(--color-119)!important;color:var(--color-25)!important}}
+.cancel-plan-card {margin:24px 0;padding:20px;border:1px solid var(--color-120);border-radius:14px;background:var(--color-121);color:var(--color-122)}
 .cancel-plan-card h3 {margin:0 0 12px;font-size:18px}
-.cancel-plan-card p {font-size:14px;line-height:1.6;color:#d5c3c3}
-.cancel-plan-card a {color:#f0c56e;text-decoration:underline;font-size:14px}
+.cancel-plan-card p {font-size:14px;line-height:1.6;color:var(--color-123)}
+.cancel-plan-card a {color:var(--color-124);text-decoration:underline;font-size:14px}
 .cancel-plan-actions {display:flex;gap:12px;flex-wrap:wrap}
-.cancel-plan-button,.keep-plan-button {padding:12px 16px;border:1px solid #99575d;border-radius:8px;background:transparent;color:#ffb1b8;font:inherit;font-size:14px;cursor:pointer}
-.keep-plan-button {background:#e7bb62;border-color:#e7bb62;color:#211806}
+.cancel-plan-button,.keep-plan-button {padding:12px 16px;border:1px solid var(--color-125);border-radius:8px;background:transparent;color:var(--color-126);font:inherit;font-size:14px;cursor:pointer}
+.keep-plan-button {background:var(--color-127);border-color:var(--color-127);color:var(--color-128)}
 .cancel-plan-button:disabled,.keep-plan-button:disabled {opacity:.5;cursor:not-allowed}
+
+html:not([data-theme="DARK"]) body{background:var(--background)}
+html:not([data-theme="DARK"]) *{box-shadow:none!important;background-image:none!important} :focus-visible{outline:2px solid var(--secondary);outline-offset:3px}
